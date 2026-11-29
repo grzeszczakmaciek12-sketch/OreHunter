@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "orehunter",
+  "version": "${version}",
+  "name": "OreHunter",
+  "description": "A Fabric client mod with a polished in-game ore scanner screen.",
+  "authors": ["OreHunter contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["pl.orehunter.OreHunterClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
