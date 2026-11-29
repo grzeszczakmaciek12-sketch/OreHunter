@@ -1,22 +1,19 @@
 # OreHunter
 
-A Fabric client-side Minecraft mod for Java Edition 1.21.4.
+A client-side **Fabric** mod for Minecraft Java Edition **1.21.4**.
 
-## Current status
-
-The first milestone adds an in-game ore scanner for nearby, already-loaded blocks. It reports the nearest iron and diamond ore coordinates. It does not use x-ray rendering, access unloaded chunks, or bypass server rules.
+## Features
+- Press **O** to open the OreHunter interface.
+- Dark custom GUI with a mint accent, scan button, status and result list.
+- Finds nearby iron ore and diamond ore (including deepslate variants) in already-loaded chunks.
+- Shows coordinates for the nearest results.
 
 ## Build
+- Java 21
+- Minecraft 1.21.4
+- Fabric Loader and Fabric API
 
-- Minecraft: 1.21.4
-- Java: 21
-- Loader: Fabric
+Run `./gradlew build` (Windows: `gradlew.bat build`). The mod JAR is created in `build/libs/`.
 
-Run `./gradlew build` (Windows: `gradlew.bat build`). The built mod jar will be in `build/libs/`.
-
-## Commands
-
-- `/orehunter scan` — scan nearby loaded blocks for iron and diamond ore.
-- `/orehunter stop` — stop a scan.
-
-Use automation only in single-player or on servers where the server rules explicitly allow it.
+## Notes
+The scanner reads blocks already loaded by the client. It does not reveal hidden/unloaded chunks or bypass server protections. Use mods and automation only where the server rules permit them.
