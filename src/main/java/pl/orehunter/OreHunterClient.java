@@ -17,7 +17,15 @@ public final class OreHunterClient implements ClientModInitializer {
         ));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openMenuKey.wasPressed()) {
-                if (client.player != null) client.setScreen(new OreHunterScreen());
+                if (client.player != null) {
+                    OreHunterAutomation.stop(client);
+                    client.setScreen(new OreHunterScreen());
+                }
+            }
+            if (client.currentScreen == null) {
+                OreHunterAutomation.tick(client);
+            } else {
+                client.options.forwardKey.setPressed(false);
             }
         });
     }
