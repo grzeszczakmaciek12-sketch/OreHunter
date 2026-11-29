@@ -27,7 +27,7 @@ public final class OreHunterClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         openGuiKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
-            "key.orehunter.open_gui", GLFW.GLFW_KEY_O, "category.orehunter"
+            "key.orehunter.open_gui", net.minecraft.client.util.InputUtil.Type.KEYSYM, GLFW.GLFW_KEY_O, "category.orehunter"
         ));
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             while (openGuiKey.wasPressed()) {
